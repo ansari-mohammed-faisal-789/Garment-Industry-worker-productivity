@@ -1,0 +1,5 @@
+Model,MAE,RMSE,R2
+Ridge,0.1014,0.1575,0.052
+Random Forest,0.0884,0.1311,0.3438
+Hist Gradient Boosting,0.0962,0.1358,0.2958
+Baseline (previous record),0.097,0.1622,-0.0045

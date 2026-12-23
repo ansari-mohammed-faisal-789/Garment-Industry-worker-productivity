@@ -1,0 +1,7 @@
+Model,MAE,RMSE,R2
+Ridge,0.1054,0.15,0.0766
+Random Forest,0.1,0.1423,0.1687
+Hist Gradient Boosting,0.1064,0.1476,0.1055
+Baseline (tomorrow = today),0.0935,0.1586,-0.0326
+Baseline (3-record rolling mean),0.1183,0.1716,-0.2098
+Baseline (team historical mean),0.1134,0.1572,-0.0143
