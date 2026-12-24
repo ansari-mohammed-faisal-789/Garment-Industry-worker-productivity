@@ -1,4 +1,7 @@
 # Garment-Industry-worker-productivity
+app link deployed on streamlit
+https://garment-industry-worker-prductivity.streamlit.app/
+
 Machine learning project that predicts garment worker productivity and classifies teams as Low, Medium or High performing, with a Streamlit dashboard.
 ************************************************************************************************************************************************************************# Garment Worker Productivity Prediction
 
